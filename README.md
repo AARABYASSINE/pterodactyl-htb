@@ -330,15 +330,3 @@ cat /root/root.txt
 
 ---
 
-## References
-
-- [Pterodactyl Panel Official Repository](https://github.com/pterodactylproject)
-- [CVE-2025-49132 POC](https://github.com/str1keboo/CVE-2025-49132/)
-- [CVE-2025-6019 POC](https://github.com/guinea-offensive-security/CVE-2025-6019)
-- [HackTheBox Pterodactyl Machine](https://www.hackthebox.com/)
-
----
-
-**Machine Owned:** ✅ User + Root Flags Captured  
-**Exploitation Difficulty:** Medium  
-**Author:** Based on Ibrahim Isiaq Bolaji's Walkthrough
